@@ -1,0 +1,55 @@
+# Build output
+# Build experiments into build/ or bin/ so extensionless executables
+# stay out of the source tree.
+build/
+bin/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.out
+*.exe
+*.d
+
+# Compiler intermediates
+# (*.s / *.asm are NOT ignored: disassembly excerpts are often results worth
+# committing. Generate throwaway listings into build/ instead.)
+*.i
+*.ii
+*.gch
+*.pch
+
+# Profiling and benchmark artifacts
+perf.data
+perf.data.old
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# Crash and debug artifacts
+core
+core.*
+vgcore.*
+*.dSYM/
+
+# Tooling
+compile_commands.json
+.cache/
+.clangd/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code local (per-user) settings
+.claude/settings.local.json
